@@ -1,5 +1,5 @@
 # Build stage: gettext is a GPL build tool and is not shipped in the final image.
-FROM python:3.13-slim AS messages
+FROM python:3.15-slim AS messages
 
 RUN apt-get update \
     && apt-get install --yes --no-install-recommends gettext \
@@ -9,7 +9,7 @@ COPY frontend/locale /locale
 RUN find /locale -name '*.po' -exec sh -c 'msgfmt --check -o "${1%.po}.mo" "$1"' _ {} \;
 
 
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
