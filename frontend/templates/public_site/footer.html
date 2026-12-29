@@ -1,0 +1,16 @@
+{% load i18n %}
+<footer class="site-footer">
+  <div class="footer-inner">
+    <nav aria-label="{% translate 'Footer' %}">
+      <a href="{{ page_urls.home }}">{% translate "Home" %}</a>
+      <a href="{{ page_urls.guide }}">{% translate "How to contribute" %}</a>
+      <a href="{{ page_urls.faq }}">{% translate "FAQ" %}</a>
+      <a href="{{ page_urls.faq }}#privacy">{% translate "Privacy" %}</a>
+      <a href="{{ page_urls.faq }}#license">{% translate "License" %}</a>
+      <a href="{{ page_urls.faq }}#deletion">{% translate "Deletion" %}</a>
+      <a href="{{ page_urls.licenses }}">{% translate "Open-source licenses" %}</a>
+      {% if dataset_url %}<a href="{{ dataset_url }}">{% translate "Public dataset" %}</a>{% endif %}
+    </nav>
+    <p>{% translate "A separate project by Gonaj, inspired by Swathanthra Malayalam Computing." %}</p>
+  </div>
+</footer>

@@ -1,0 +1,12 @@
+{
+  "$comment": "Recorded exceptions for Constitution Principle VI. Weak-copyleft entries need a justification and a plan reference; any other disallowed license also needs maintainer_approved: true.",
+  "exceptions": [
+    {
+      "package": "psycopg",
+      "license": "LGPL-3.0-only",
+      "justification": "Psycopg 3 is the PostgreSQL driver Django 5.2 supports for the constitutional PostgreSQL baseline. It is installed unmodified from the hash-locked PyPI release and dynamically links the system libpq, so the application remains MIT-licensed and a recipient can replace the library. Its LGPL text is kept in third-party/psycopg-LICENSE, the GNU GPL 3.0 text the LGPL requires to accompany it is kept in third-party/gpl-3.0-LICENSE, and both are listed on the open-source licenses page and in NOTICE.md. The pure-Python package is used instead of psycopg-binary so no vendored binary libraries ship without notices.",
+      "plan_reference": "specs/20261227-193850-public-information-site/plan.md#third-party-licenses",
+      "maintainer_approved": false
+    }
+  ]
+}

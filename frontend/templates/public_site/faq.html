@@ -1,0 +1,58 @@
+{% extends "public_site/base.html" %}
+{% load i18n %}
+
+{% block title %}{% translate "FAQ" %} · {% translate "Malayalam Speech Corpus" %}{% endblock %}
+
+{% block content %}
+<header class="content-header">
+  <p class="eyebrow">{% translate "Questions before contributing" %}</p>
+  <h1>{% translate "Frequently asked questions" %}</h1>
+  <p class="lead">{% translate "How recordings are collected, reviewed, published, licensed, and removed." %}</p>
+</header>
+
+<section id="purpose" class="faq-item">
+  <h2>{% translate "What is this project?" %}</h2>
+  <p>{% translate "Gonaj's Malayalam Speech Corpus is a volunteer project that collects clear Malayalam recordings so researchers and builders can use an openly licensed speech dataset." %}</p>
+</section>
+
+<section id="privacy" class="faq-item">
+  <h2>{% translate "What is collected and what is published?" %}</h2>
+  <p>{% translate "Participation requires an account, current consent, and the recording. Contributors may also choose to provide age group, gender, and dialect or district. A display name can be entered for credits only with explicit opt-in." %}</p>
+  <p>{% translate "Approved, consented recordings that are not hidden or deleted are prepared for versioned Hugging Face releases. A release can contain the sentence, clip and category details, a random stable speaker ID, optional speaker details, duration, and consent version." %}</p>
+  <p>{% translate "Email addresses and internal account IDs are not published. A contributor's name appears only in a separate credits file when that contributor explicitly chose to be credited." %}</p>
+</section>
+
+<section id="review" class="faq-item">
+  <h2>{% translate "How are recordings published?" %}</h2>
+  <p>{% translate "Other contributors review recordings against the displayed sentence. Only approved, consented recordings that are not hidden or deleted are included. Releases are versioned and rerunnable so the same recording is not duplicated after a failed retry." %}</p>
+  {% if not dataset_url %}<p>{% translate "The public release is not available yet. This page will link to it after a verified release exists." %}</p>{% endif %}
+</section>
+
+<section id="license" class="faq-item">
+  <h2>{% translate "What license applies?" %}</h2>
+  <p>{% translate "The dataset is offered under Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)." %}</p>
+  <p>{% translate "You must give appropriate credit when reusing it. If you adapt and share the material, you must use the same or a compatible license and indicate changes." %}</p>
+  <p><a href="https://creativecommons.org/licenses/by-sa/4.0/">{% translate "Read the CC BY-SA 4.0 license" %}</a></p>
+</section>
+
+<section id="deletion" class="faq-item">
+  <h2>{% translate "How can I request deletion?" %}</h2>
+  {% if deletion_email %}
+    <p>{% translate "Send a request without signing in to" %} <a href="mailto:{{ deletion_email }}">{{ deletion_email }}</a>.</p>
+  {% else %}
+    <p>{% translate "A verified deletion contact has not been published yet. Do not send personal information until the verified Gonaj address appears here." %}</p>
+  {% endif %}
+  <p>{% translate "A completed request removes the account and recordings from the service and queues published recordings for removal in the next dataset release. This may take until that release is produced." %}</p>
+  <p>{% translate "The project cannot recall recordings from older releases and copies that other people already downloaded. Retained backups expire according to the stated backup schedule." %}</p>
+</section>
+
+<section id="smc" class="faq-item">
+  <h2>{% translate "Is this the same project as SMC's Malayalam Speech Corpus?" %}</h2>
+  <p>{% translate "No. This corpus is separate from and not affiliated with Swathanthra Malayalam Computing's Malayalam Speech Corpus. Gonaj runs this project. SMC's earlier corpus inspired it and is credited for that inspiration." %}</p>
+</section>
+
+<section id="suggest" class="faq-item">
+  <h2>{% translate "Why is a sign-in needed?" %}</h2>
+  <p>{% translate "The contribution system needs to record consent, prevent the same person from reviewing their own recording or voting twice, and provide a path to manage and delete recordings. Reading this Guide and FAQ never requires sign-in." %}</p>
+</section>
+{% endblock %}

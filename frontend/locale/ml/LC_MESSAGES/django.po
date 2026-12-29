@@ -1,0 +1,461 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Malayalam Speech Corpus\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 10:36+0530\n"
+"PO-Revision-Date: 2026-12-27 20:13+0530\n"
+"Last-Translator: Malayalam Speech Corpus maintainers\n"
+"Language-Team: Malayalam\n"
+"Language: ml\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Web framework that renders these pages"
+msgstr "ഈ പേജുകൾ നിർമ്മിക്കുന്ന വെബ് ഫ്രെയിംവർക്ക്"
+
+msgid "Application server"
+msgstr "ആപ്ലിക്കേഷൻ സെർവർ"
+
+msgid ""
+"PostgreSQL database driver. It is used by this site and covered by the LGPL. "
+"It is installed unmodified, so you can replace it."
+msgstr ""
+"PostgreSQL ഡാറ്റാബേസ് ഡ്രൈവർ. ഈ സൈറ്റ് ഇത് ഉപയോഗിക്കുന്നു, ഇത് LGPL ലൈസൻസിന് കീഴിലാണ്. "
+"മാറ്റം വരുത്താതെയാണ് ഇൻസ്റ്റാൾ ചെയ്തിരിക്കുന്നത്, അതിനാൽ നിങ്ങൾക്ക് ഇത് മാറ്റി മറ്റൊന്ന് ഉപയോഗിക്കാം."
+
+msgid "Django support library"
+msgstr "ജാങ്കോയുടെ സഹായക ലൈബ്രറി"
+
+msgid "Gunicorn support library"
+msgstr "ഗൺയൂണികോണിന്റെ സഹായക ലൈബ്രറി"
+
+msgid "Malayalam typeface served with these pages"
+msgstr "ഈ പേജുകൾക്കൊപ്പം നൽകുന്ന മലയാളം അക്ഷരരൂപം"
+
+msgid "Runtime and libpq; each package keeps its own license in the image"
+msgstr "ഇമേജിലെ റൺടൈമും libpq-ഉം; ഓരോ പാക്കേജിനും സ്വന്തം ലൈസൻസ് ഉണ്ട്"
+
+msgid "Web server in front of the application, used unmodified"
+msgstr "ആപ്ലിക്കേഷന് മുന്നിലുള്ള, മാറ്റം വരുത്താതെ ഉപയോഗിക്കുന്ന വെബ് സെർവർ"
+
+msgid "Database server, used unmodified"
+msgstr "മാറ്റം വരുത്താതെ ഉപയോഗിക്കുന്ന ഡാറ്റാബേസ് സെർവർ"
+
+msgid "This action needs a form submission"
+msgstr "ഈ പ്രവർത്തനത്തിന് ഫോം സമർപ്പണം ആവശ്യമാണ്"
+
+msgid "Return to the page and use the save-language button."
+msgstr "പേജിലേക്ക് മടങ്ങി ഭാഷ ഓർമ്മിക്കുന്ന ബട്ടൺ ഉപയോഗിക്കുക."
+
+msgid "The language change was not accepted"
+msgstr "ഭാഷ മാറ്റം സ്വീകരിച്ചില്ല"
+
+msgid "Return to the page and use the Malayalam or English save button."
+msgstr "പേജിലേക്ക് മടങ്ങി മലയാളം അല്ലെങ്കിൽ ഇംഗ്ലീഷ് ഓർമ്മിക്കുന്ന ബട്ടൺ ഉപയോഗിക്കുക."
+
+msgid "The language choice could not be saved"
+msgstr "ഭാഷ തിരഞ്ഞെടുക്കൽ ഓർമ്മിക്കാൻ കഴിഞ്ഞില്ല"
+
+msgid "Return to the page and submit the save-language button again."
+msgstr "പേജിലേക്ക് മടങ്ങി ഭാഷ ഓർമ്മിക്കുന്ന ബട്ടൺ വീണ്ടും ഉപയോഗിക്കുക."
+
+msgid "Malayalam Speech Corpus"
+msgstr "മലയാളം സംസാര ശേഖരം"
+
+msgid "Skip to content"
+msgstr "ഉള്ളടക്കത്തിലേക്ക് പോകുക"
+
+msgid "FAQ"
+msgstr "പതിവ് ചോദ്യങ്ങൾ"
+
+msgid "Questions before contributing"
+msgstr "സംഭാവന നൽകുന്നതിന് മുമ്പ്"
+
+msgid "Frequently asked questions"
+msgstr "പതിവായി ചോദിക്കുന്ന ചോദ്യങ്ങൾ"
+
+msgid ""
+"How recordings are collected, reviewed, published, licensed, and removed."
+msgstr ""
+"റെക്കോർഡിംഗുകൾ ശേഖരിക്കുന്നതും പരിശോധിക്കുന്നതും പ്രസിദ്ധീകരിക്കുന്നതും അനുമതി നീക്കം ചെയ്യലും "
+"എങ്ങനെ നടക്കുന്നു."
+
+msgid "What is this project?"
+msgstr "ഇത് എന്ത് പദ്ധതി?"
+
+msgid ""
+"Gonaj's Malayalam Speech Corpus is a volunteer project that collects clear "
+"Malayalam recordings so researchers and builders can use an openly licensed "
+"speech dataset."
+msgstr ""
+"ഗോനാജിന്റെ മലയാളം സംസാര ശേഖരം, ഗവേഷകർക്കും നിർമ്മാതാക്കൾക്കും തുറന്ന ലൈസൻസുള്ള സംഭാഷണ "
+"ശേഖരം ഉപയോഗിക്കാൻ വ്യക്തമായി വായിച്ച മലയാള റെക്കോർഡിംഗുകൾ ശേഖരിക്കുന്നൊരു സന്നദ്ധ "
+"പ്രവർത്തന പദ്ധതിയാണ്."
+
+msgid "What is collected and what is published?"
+msgstr "എന്താണ് ശേഖരിക്കുന്നത്, എന്താണ് പ്രസിദ്ധീകരിക്കുന്നത്?"
+
+msgid ""
+"Participation requires an account, current consent, and the recording. "
+"Contributors may also choose to provide age group, gender, and dialect or "
+"district. A display name can be entered for credits only with explicit opt-"
+"in."
+msgstr ""
+"പങ്കെടുക്കാൻ അക്കൗണ്ടും നിലവിലെ സമ്മതവും റെക്കോർഡിംഗും ആവശ്യമാണ്. സംഭാവനാക്കാർ "
+"പ്രായവിഭാഗം, ലിംഗം, പ്രാദേശികഭാഷാ വ്യത്യാസം അല്ലെങ്കിൽ ജില്ല എന്നിവ നൽകാൻ "
+"തിരഞ്ഞെടുക്കാം. വ്യക്തമായ ഓപ്‌റ്റ്-ഇൻ അനുമതിയോടെ മാത്രം ക്രെഡിറ്റിനായി പ്രദർശനപ്പേര് നൽകാം."
+
+msgid ""
+"Approved, consented recordings that are not hidden or deleted are prepared "
+"for versioned Hugging Face releases. A release can contain the sentence, "
+"clip and category details, a random stable speaker ID, optional speaker "
+"details, duration, and consent version."
+msgstr ""
+"മറച്ചതോ ഇല്ലാതാക്കിയതോ അല്ലാത്ത അംഗീകൃതവും സമ്മതം ലഭിച്ചവുമായ റെക്കോർഡിംഗുകൾ പതിപ്പ് ഉള്ള "
+"ഹഗ്ഗിംഗ് ഫേസ് റിലീസുകൾക്കായി തയ്യാറാക്കുന്നു. ഒരു റിലീസിൽ വാക്യം, ക്ലിപ്പ്, വിഭാഗ "
+"വിശദാംശങ്ങൾ, ക്രമമില്ലാത്ത സ്ഥിര സ്പീക്കർ ഐഡി, നൽകാൻ തിരഞ്ഞെടുത്ത സ്പീക്കർ വിവരങ്ങൾ, "
+"ദൈർഘ്യം, സമ്മത പതിപ്പ് എന്നിവ ഉൾപ്പെടുത്താം."
+
+msgid ""
+"Email addresses and internal account IDs are not published. A contributor's "
+"name appears only in a separate credits file when that contributor "
+"explicitly chose to be credited."
+msgstr ""
+"ഇമെയിൽ വിലാസങ്ങളും ആന്തരിക അക്കൗണ്ട് ഐഡികളും പ്രസിദ്ധീകരിക്കുന്നില്ല. വ്യക്തമായി ക്രെഡിറ്റ് "
+"നേടാനുദ്ദേശിച്ചപ്പോൾ മാത്രം മറ്റൊരു ക്രെഡിറ്റ് ഫയലിൽ സംഭാവകന്റെ പേര് ഉൾപ്പെടും."
+
+msgid "How are recordings published?"
+msgstr "റെക്കോർഡിംഗുകൾ എങ്ങനെ പ്രസിദ്ധീകരിക്കുന്നു?"
+
+msgid ""
+"Other contributors review recordings against the displayed sentence. Only "
+"approved, consented recordings that are not hidden or deleted are included. "
+"Releases are versioned and rerunnable so the same recording is not "
+"duplicated after a failed retry."
+msgstr ""
+"മറ്റ് പങ്കാളികൾ പ്രദർശിപ്പിച്ച വാക്യവുമായി റെക്കോർഡിംഗ് പരിശോധിക്കുന്നു. മറച്ചതോ നീക്കിയതോ "
+"അല്ലാത്ത അംഗീകൃതവും സമ്മതം ലഭിച്ചവയുമായ റെക്കോർഡിംഗുകൾ മാത്രമേ ഉൾപ്പെടുത്തൂ. പരാജയപ്പെട്ട "
+"വീണ്ടും ശ്രമത്തിനുശേഷം ഒരേ റെക്കോർഡിംഗ് ആവർത്തിക്കാതിരിക്കാൻ റിലീസുകൾ പതിപ്പുകളായി "
+"തയ്യാറാക്കി വീണ്ടും പ്രവർത്തിപ്പിക്കാം."
+
+msgid ""
+"The public release is not available yet. This page will link to it after a "
+"verified release exists."
+msgstr ""
+"പൊതു റിലീസ് ഇപ്പോഴും ലഭ്യമല്ല. സ്ഥിരീകരിച്ചൊരു റിലീസ് ഉണ്ടായ ശേഷം ഈ പേജിൽ അത് ചേർക്കും."
+
+msgid "What license applies?"
+msgstr "ഏത് ലൈസൻസാണ് ബാധകമാകുന്നത്?"
+
+msgid ""
+"The dataset is offered under Creative Commons Attribution-ShareAlike 4.0 "
+"International (CC BY-SA 4.0)."
+msgstr ""
+"ശേഖരം ക്രിയേറ്റീവ് കോമൺസ് ആട്രിബ്യൂഷൻ-ഷെയർഎലൈക്ക് 4.0 ഇൻറർനാഷണൽ (CC BY-SA 4.0) "
+"പ്രകാരമാണ് നൽകുന്നത്."
+
+msgid ""
+"You must give appropriate credit when reusing it. If you adapt and share the "
+"material, you must use the same or a compatible license and indicate changes."
+msgstr ""
+"ഇത് വീണ്ടും ഉപയോഗിക്കുമ്പോൾ ശരിയായ ക്രെഡിറ്റ് നൽകണം. ഉള്ളടക്കം മാറ്റി പങ്കിടുമ്പോൾ സമാനമോ "
+"അനുയോജ്യമോ ആയ ലൈസൻസിൽ പങ്കിടുകയും മാറ്റങ്ങൾ സൂചിപ്പിക്കുകയും വേണം."
+
+msgid "Read the CC BY-SA 4.0 license"
+msgstr "CC BY-SA 4.0 ലൈസൻസ് വായിക്കുക"
+
+msgid "How can I request deletion?"
+msgstr "നീക്കം ചെയ്യൽ എങ്ങനെ അഭ്യർത്ഥിക്കാം?"
+
+msgid "Send a request without signing in to"
+msgstr "സൈൻ ഇൻ ചെയ്യാതെ അഭ്യർത്ഥന അയയ്ക്കുക:"
+
+msgid ""
+"A verified deletion contact has not been published yet. Do not send personal "
+"information until the verified Gonaj address appears here."
+msgstr ""
+"സ്ഥിരീകരിച്ച നീക്കൽ ബന്ധപ്പെടൽ വിവരങ്ങൾ ഇതുവരെയും പ്രസിദ്ധീകരിച്ചിട്ടില്ല. സ്ഥിരീകരിച്ച "
+"ഗോനാജ് വിലാസം ഇവിടെയെത്തുന്നത് വരെ വ്യക്തിഗത വിവരങ്ങൾ അയയ്ക്കരുത്."
+
+msgid ""
+"A completed request removes the account and recordings from the service and "
+"queues published recordings for removal in the next dataset release. This "
+"may take until that release is produced."
+msgstr ""
+"പൂർത്തിയായ അഭ്യർത്ഥന സേവനത്തിൽ നിന്നു അക്കൗണ്ടും റെക്കോർഡിംഗുകളും നീക്കം ചെയ്ത് പ്രസിദ്ധീകരിച്ച "
+"റെക്കോർഡിംഗുകൾ അടുത്ത ഡാറ്റാസെറ്റ് റിലീസിൽ നീക്കം ചെയ്യാൻ പട്ടികയിൽ ചേർക്കും. ആ റിലീസ് "
+"തയ്യാറാകുന്നത് വരെ ഇത് കാത്തിരിക്കേണ്ടിവരും."
+
+msgid ""
+"The project cannot recall recordings from older releases and copies that "
+"other people already downloaded. Retained backups expire according to the "
+"stated backup schedule."
+msgstr ""
+"പഴയ റിലീസുകളിലും മറ്റുള്ളവർ ഇതിനകം ഡൗൺലോഡ് ചെയ്ത പകർപ്പുകളിലും നിന്നുള്ള റെക്കോർഡിംഗുകൾ "
+"പദ്ധതി തിരിച്ചെടുക്കാൻ കഴിയില്ല. സൂക്ഷിച്ചിരിക്കുന്ന ബാക്കപ്പുകൾ പ്രഖ്യാപിച്ച സമയം അനുസരിച്ച് "
+"കാലഹരണപ്പെടും."
+
+msgid "Is this the same project as SMC's Malayalam Speech Corpus?"
+msgstr "ഇത് SMC-യുടെ മലയാളം സംസാര ശേഖരത്തിന്റെ തന്നെ പദ്ധതിയാണോ?"
+
+msgid ""
+"No. This corpus is separate from and not affiliated with Swathanthra "
+"Malayalam Computing's Malayalam Speech Corpus. Gonaj runs this project. "
+"SMC's earlier corpus inspired it and is credited for that inspiration."
+msgstr ""
+"അല്ല. ഈ ശേഖരം സ്വതന്ത്ര മലയാളം കംപ്യൂട്ടിങ്ങിന്റെ മലയാളം സംസാര ശേഖരത്തിൽ നിന്നു വ്യത്യസ്തവും "
+"അതുമായി ബന്ധമില്ലാത്തതുമാണ്. ഗോനാജ് ഈ പദ്ധതി നടത്തുന്നു. SMC-യുടെ പഴയ ശേഖരം ഇതിന് "
+"പ്രചോദനമായത് ക്രെഡിറ്റ് ചെയ്യുന്നു."
+
+msgid "Why is a sign-in needed?"
+msgstr "എന്തുകൊണ്ട് സൈൻ ഇൻ ആവശ്യമാണ്?"
+
+msgid ""
+"The contribution system needs to record consent, prevent the same person "
+"from reviewing their own recording or voting twice, and provide a path to "
+"manage and delete recordings. Reading this Guide and FAQ never requires sign-"
+"in."
+msgstr ""
+"സമ്മതം രേഖപ്പെടുത്താനും ഒരാൾ സ്വന്തം റെക്കോർഡിംഗ് അവലോകനം ചെയ്യുകയോ രണ്ടുതവണ വോട്ട് ചെയ്യുകയോ "
+"തടയാനും റെക്കോർഡിംഗുകൾ കൈകാര്യം ചെയ്യാനും നീക്കം ചെയ്യാനുമുള്ള വഴി നൽകാനും സംഭാവന "
+"സംവിധാനം സൈൻ ഇൻ ആവശ്യപ്പെടുന്നു. ഈ ഗൈഡും പതിവ് ചോദ്യങ്ങളും വായിക്കാൻ സൈൻ ഇൻ ആവശ്യമില്ല."
+
+msgid "Footer"
+msgstr "ഫൂട്ടർ"
+
+msgid "Home"
+msgstr "മുഖം"
+
+msgid "How to contribute"
+msgstr "എങ്ങനെ സംഭാവന നൽകാം"
+
+msgid "Privacy"
+msgstr "സ്വകാര്യത"
+
+msgid "License"
+msgstr "ലൈസൻസ്"
+
+msgid "Deletion"
+msgstr "നീക്കം ചെയ്യൽ"
+
+msgid "Open-source licenses"
+msgstr "ഓപ്പൺ സോഴ്സ് ലൈസൻസുകൾ"
+
+msgid "Public dataset"
+msgstr "പൊതു ഡാറ്റാസെറ്റ്"
+
+msgid ""
+"A separate project by Gonaj, inspired by Swathanthra Malayalam Computing."
+msgstr ""
+"സ്വതന്ത്ര മലയാളം കംപ്യൂട്ടിംഗിൽ നിന്ന് പ്രചോദനം ലഭിച്ച, ഗോനാജ് നടത്തുന്ന വ്യത്യസ്ത പദ്ധതി."
+
+msgid "Before you begin"
+msgstr "ആരംഭിക്കുന്നതിന് മുമ്പ്"
+
+msgid ""
+"A good recording is clear, faithful to the displayed sentence, and "
+"comfortable to review."
+msgstr ""
+"നല്ലൊരു റെക്കോർഡിംഗ് വ്യക്തവും പ്രദർശിപ്പിച്ച വാക്യത്തോട് വിശ്വസ്തവുമായിരിക്കുകയും അവലോകനം "
+"ചെയ്യാൻ എളുപ്പമുള്ളതുമായിരിക്കുകയും വേണം."
+
+msgid "Recording"
+msgstr "റെക്കോർഡിംഗ്"
+
+msgid "Read the complete sentence first"
+msgstr "മുഴുവൻ വാക്യവും ആദ്യം വായിക്കുക"
+
+msgid ""
+"Understand every word before recording. Read the displayed text as it is "
+"written, without adding, replacing, or dropping words."
+msgstr ""
+"റെക്കോർഡ് ചെയ്യുന്നതിന് മുമ്പ് ഓരോ വാക്കും മനസ്സിലാക്കുക. പ്രദർശിപ്പിച്ച വാചകം എഴുതിയതുപോലെ "
+"തന്നെ വായിക്കുക; വാക്കുകൾ കൂട്ടാനോ മാറ്റാനോ ഒഴിവാക്കാനോ പാടില്ല."
+
+msgid "Find a quiet place"
+msgstr "ശാന്തമായ സ്ഥലം കണ്ടെത്തുക"
+
+msgid ""
+"Keep the phone or microphone a steady distance from your mouth. Reduce fans, "
+"traffic, music, and conversations in the background."
+msgstr ""
+"ഫോണോ മൈക്രോഫോണോ വായിൽ നിന്ന് സ്ഥിരമായ അകലത്തിൽ വെക്കുക. ഫാൻ, ഗതാഗതം, സംഗീതം, "
+"പശ്ചാത്തല സംഭാഷണങ്ങൾ എന്നിവ കുറയ്ക്കുക."
+
+msgid "Speak naturally and clearly"
+msgstr "സ്വാഭാവികമായും വ്യക്തമായും സംസാരിക്കുക"
+
+msgid ""
+"Use your normal voice and a comfortable pace. Do not shout, whisper, or "
+"rush. Leave a short pause before and after the sentence."
+msgstr ""
+"നിങ്ങളുടെ സാധാരണ ശബ്ദവും സുഖകരമായ വേഗതയും ഉപയോഗിക്കുക. ഉറക്കെ വിളിക്കുകയോ "
+"മുരൾധ്വനിയിലാകുകയോ തിടുക്കപ്പെടുകയോ ചെയ്യരുത്. വാക്യത്തിന് മുമ്പും ശേഷവും ചെറിയ ഇടവേള നൽകുക."
+
+msgid "Listen before sending"
+msgstr "അയയ്ക്കുന്നതിന് മുമ്പ് കേൾക്കുക"
+
+msgid ""
+"Play the recording. Record it again if the voice is cut off, too quiet, "
+"difficult to understand, or different from the displayed sentence."
+msgstr ""
+"റെക്കോർഡിംഗ് പ്ലേ ചെയ്യുക. ശബ്ദം മുറിഞ്ഞതോ വളരെ താഴ്ന്നതോ മനസ്സിലാകാത്തതോ പ്രദർശിപ്പിച്ച "
+"വാക്യത്തിൽ നിന്ന് വ്യത്യസ്തമോ ആണെങ്കിൽ വീണ്ടും റെക്കോർഡ് ചെയ്യുക."
+
+msgid "A useful recording sounds like this"
+msgstr "ഉപകാരപ്രദമായ റെക്കോർഡിംഗ് ഇങ്ങനെയാണ് കേൾക്കുന്നത്"
+
+msgid ""
+"A steady voice says every word of the displayed sentence, with natural "
+"Malayalam pronunciation and no competing sound."
+msgstr ""
+"പ്രദർശിപ്പിച്ച വാക്യത്തിലെ ഓരോ വാക്കും സ്ഥിരമായ ശബ്ദത്തിൽ സ്വാഭാവിക മലയാള ഉച്ചാരണത്തോടെ "
+"മത്സരിക്കുന്ന മറ്റൊരു ശബ്ദമില്ലാതെ പറയപ്പെടുന്നു."
+
+msgid "If it is not faithful, do not submit it."
+msgstr "വാക്യത്തോട് വിശ്വസ്തമല്ലെങ്കിൽ അയയ്ക്കരുത്."
+
+msgid "Reviewing"
+msgstr "അവലോകനം"
+
+msgid "Compare with the sentence"
+msgstr "വാക്യവുമായി താരതമ്യം ചെയ്യുക"
+
+msgid ""
+"Listen from start to finish and decide whether every displayed word was "
+"spoken."
+msgstr ""
+"ആദ്യം മുതൽ അവസാനം വരെ കേൾക്കുക; പ്രദർശിപ്പിച്ച ഓരോ വാക്കും പറഞ്ഞിട്ടുണ്ടോയെന്ന് തീരുമാനിക്കുക."
+
+msgid "Check the sound"
+msgstr "ശബ്ദം പരിശോധിക്കുക"
+
+msgid ""
+"Confirm that the voice is understandable and background noise does not make "
+"the words uncertain."
+msgstr ""
+"ശബ്ദം മനസ്സിലാക്കാനാകുമെന്നും പശ്ചാത്തല ശബ്ദം വാക്കുകളെ അവ്യക്തമാക്കുന്നില്ലെന്നും ഉറപ്പാക്കുക."
+
+msgid "Choose carefully"
+msgstr "ജാഗ്രതയോടെ തിരഞ്ഞെടുക്കുക"
+
+msgid ""
+"Approve only a clear match. If the sentence is missing words, changed, or "
+"hard to hear, do not approve it."
+msgstr ""
+"വ്യക്തമായി ചേരുന്ന റെക്കോർഡിംഗ് മാത്രമേ അംഗീകരിക്കാവൂ. വാക്യത്തിൽ വാക്കുകൾ വിട്ടതോ "
+"മാറ്റിയതോ വ്യക്തമല്ലാതെയോ ആണെങ്കിൽ അംഗീകരിക്കരുത്."
+
+msgid "Read what happens to recordings in the FAQ"
+msgstr "റെക്കോർഡിംഗുകൾക്ക് എന്ത് സംഭവിക്കുന്നു എന്ന് പതിവ് ചോദ്യങ്ങളിൽ വായിക്കുക"
+
+msgid "Public pages"
+msgstr "പൊതു പേജുകൾ"
+
+msgid "Menu"
+msgstr "മെനു"
+
+msgid "An open Malayalam speech project"
+msgstr "തുറന്ന മലയാളം സംഭാഷണ പദ്ധതി"
+
+msgid ""
+"Help build an open Malayalam speech dataset, one carefully read sentence at "
+"a time."
+msgstr ""
+"ജാഗ്രതയോടെ വായിക്കുന്ന ഓരോ വാക്യത്തിലൂടെയും തുറന്ന മലയാളം സംഭാഷണ ഡാറ്റാസെറ്റ് നിർമ്മിക്കാൻ "
+"സഹായിക്കുക."
+
+msgid "Read, review, publish"
+msgstr "വായിക്കുക, പരിശോധിക്കുക, പ്രസിദ്ധീകരിക്കുക"
+
+msgid "Read a sentence"
+msgstr "ഒരു വാക്യം വായിക്കുക"
+
+msgid ""
+"Contributors read displayed Malayalam sentences aloud after signing in and "
+"giving consent."
+msgstr ""
+"സൈൻ ഇൻ ചെയ്‌ത് സമ്മതം നൽകിയ ശേഷം സംഭാവനക്കാർ പ്രദർശിപ്പിച്ച മലയാളം വാക്യങ്ങൾ ഉറക്കെ "
+"വായിക്കുന്നു."
+
+msgid "Others check it"
+msgstr "മറ്റുള്ളവർ പരിശോധിക്കുന്നു"
+
+msgid ""
+"Other contributors listen and check that the recording matches the sentence."
+msgstr ""
+"മറ്റ് സംഭാവനക്കാർ റെക്കോർഡിംഗ് കേട്ട് അത് വാക്യവുമായി പൊരുത്തപ്പെടുന്നുണ്ടോയെന്ന് പരിശോധിക്കുന്നു."
+
+msgid "An open release"
+msgstr "തുറന്ന റിലീസ്"
+
+msgid ""
+"Approved, consented recordings that are not hidden or deleted are published "
+"in a versioned dataset."
+msgstr ""
+"മറച്ചതോ ഇല്ലാതാക്കിയതോ അല്ലാത്ത അംഗീകൃതവും സമ്മതം ലഭിച്ചവുമായ റെക്കോർഡിംഗുകൾ പതിപ്പ് ഉള്ള "
+"ഡാറ്റാസെറ്റിൽ പ്രസിദ്ധീകരിക്കുന്നു."
+
+msgid "Open by intention"
+msgstr "തുറന്നതാകാൻ ഉദ്ദേശിച്ചുകൊണ്ട്"
+
+msgid ""
+"The planned dataset uses the CC BY-SA 4.0 license. The FAQ explains what is "
+"collected, what is published, how reuse works, and what deletion can and "
+"cannot change."
+msgstr ""
+"ആസൂത്രണം ചെയ്ത ഡാറ്റാസെറ്റിന് CC BY-SA 4.0 ലൈസൻസ് ഉപയോഗിക്കും. എന്താണ് ശേഖരിക്കുന്നത്, "
+"എന്താണ് പ്രസിദ്ധീകരിക്കുന്നത്, പുനരുപയോഗം എങ്ങനെ പ്രവർത്തിക്കുന്നു, നീക്കം ചെയ്യലിൽ എന്ത് "
+"മാറുന്നതെന്നും മാറാത്തതെന്നും പതിവ് ചോദ്യങ്ങൾ വിശദീകരിക്കുന്നു."
+
+msgid "Read the FAQ"
+msgstr "പതിവ് ചോദ്യങ്ങൾ വായിക്കുക"
+
+msgid "Credits and notices"
+msgstr "ക്രെഡിറ്റുകളും അറിയിപ്പുകളും"
+
+msgid ""
+"This site is built with open-source software and a licensed typeface. Each "
+"item below keeps its own license, and the license texts are served from this "
+"site."
+msgstr ""
+"ഈ സൈറ്റ് ഓപ്പൺ സോഴ്സ് സോഫ്റ്റ്‌വെയറും ലൈസൻസുള്ള ഒരു അക്ഷരരൂപവും ഉപയോഗിച്ച് നിർമ്മിച്ചതാണ്. "
+"താഴെയുള്ള ഓരോ ഘടകത്തിനും അതിന്റേതായ ലൈസൻസ് ഉണ്ട്; ലൈസൻസ് വാചകങ്ങൾ ഈ സൈറ്റിൽ നിന്നുതന്നെ "
+"ലഭിക്കും."
+
+msgid "This project"
+msgstr "ഈ പദ്ധതി"
+
+msgid "Source code and documentation: MIT License."
+msgstr "സോഴ്സ് കോഡും ഡോക്യുമെന്റേഷനും: MIT ലൈസൻസ്."
+
+msgid ""
+"The planned dataset: Creative Commons Attribution-ShareAlike 4.0 "
+"International (CC BY-SA 4.0)."
+msgstr ""
+"ആസൂത്രണം ചെയ്ത ഡാറ്റാസെറ്റ്: ക്രിയേറ്റീവ് കോമൺസ് ആട്രിബ്യൂഷൻ-ഷെയർഎലൈക്ക് 4.0 ഇൻറർനാഷണൽ (CC "
+"BY-SA 4.0)."
+
+msgid "The Gonaj name and logo are not licensed for reuse."
+msgstr "ഗോനാജ് എന്ന പേരും ലോഗോയും പുനരുപയോഗത്തിനായി ലൈസൻസ് ചെയ്തിട്ടില്ല."
+
+msgid "Third-party components"
+msgstr "മൂന്നാം കക്ഷി ഘടകങ്ങൾ"
+
+msgid "Upstream license"
+msgstr "യഥാർത്ഥ ഉറവിടത്തിലെ ലൈസൻസ്"
+
+msgid "License texts are shown in English, as published by their authors."
+msgstr ""
+"ലൈസൻസ് വാചകങ്ങൾ അവയുടെ രചയിതാക്കൾ പ്രസിദ്ധീകരിച്ചതുപോലെ ഇംഗ്ലീഷിലാണ് നൽകിയിരിക്കുന്നത്."
+
+
+
+#, python-format
