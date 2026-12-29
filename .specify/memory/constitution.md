@@ -64,6 +64,31 @@
   vote uniqueness, deletion, export field allowlisting, and publishing
   idempotency.
 
+### VI. Licensing and Third-Party Compliance
+
+- Source code MUST be MIT-licensed and the dataset CC BY-SA 4.0, as recorded in
+  `LICENSE` and `NOTICE.md`. The Gonaj name and logo MUST NOT be placed under
+  any open license.
+- Before any dependency, library, font, image, template, code snippet, or other
+  third-party asset is added, its license MUST be identified and checked for
+  compatibility with distributing this project's code under MIT and its
+  dataset under CC BY-SA 4.0. Plans and research notes MUST record the license
+  of every new third-party item.
+- Permissive licenses (MIT, BSD, Apache-2.0, ISC, and similar) are allowed.
+  Weak-copyleft licenses (LGPL, MPL) MUST be justified in the plan, used
+  unmodified, and have their notices retained. GPL, AGPL, unlicensed material,
+  and licenses that restrict commercial use or redistribution MUST NOT be added
+  unless a project maintainer approves a recorded exception explaining why no
+  alternative exists.
+- Every third-party item MUST be declared in `NOTICE.md`, with upstream license
+  text kept under `third-party/` or beside the asset where required. Items
+  distributed with the product, including Docker images and assets served to
+  browsers, MUST also ship their required copyright and license notices, and
+  the product MUST provide a reachable open-source licenses page.
+- Pending a compatibility decision, an item MUST NOT be merged. Changes that
+  add or upgrade dependencies MUST re-check licenses, since a license can
+  change between versions.
+
 ## Monorepo and Architecture
 
 - The codebase MUST be a single Git monorepo under Gonaj when published, with
@@ -80,7 +105,12 @@
 
 - Plans and pull requests MUST identify affected principles and the checks or
   evidence used to verify them. CI MUST pass automated tests, dependency
-  vulnerability checks, and Django deployment checks before merge.
+  vulnerability checks, dependency license checks, and Django deployment checks
+  before merge. The license check MUST fail on any license disallowed by
+  Principle VI that lacks a recorded maintainer exception.
+- Every plan MUST include a license check for each new dependency or asset,
+  and every implementation that adds one MUST update `NOTICE.md` in the same
+  pull request. Reviewers MUST block changes that omit either.
 - UI changes MUST be checked against the shared design in both languages.
   Before launch, confirm the recording and review flows on real iOS and Android
   devices, including microphone denial, failed uploads, and assistive technology.
@@ -92,6 +122,9 @@
 - Before the first public dataset release, verify the consent, license,
   attribution, metadata allowlist, and removal workflow. The dataset card MUST
   describe these terms and the limits of withdrawing already published data.
+- Before public launch, verify that the open-source licenses page is linked from
+  the footer, that container images and served assets carry their required
+  notices, and that `NOTICE.md` matches the shipped dependencies.
 
 ## Governance
 
@@ -107,4 +140,4 @@
   non-semantic clarifications. Preserve the original ratification date and
   update the amendment date when the text changes.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-27 | **Last Amended**: 2026-12-27
+**Version**: 1.1.0 | **Ratified**: 2026-12-27 | **Last Amended**: 2026-12-28
