@@ -48,6 +48,18 @@ Dependabot opens weekly update pull requests for the Python dependencies in `bac
 
 Rebuild and redeploy images at least monthly to pick up base-image fixes.
 
+### Planned stack upgrades
+
+The MVP runs on **Django 5.2 LTS, Python 3.13, and PostgreSQL 17** on purpose. Dependabot is configured to skip major updates of these three (Django 6.x, Python 3.14 and later, PostgreSQL 18 and later) and still proposes their minor and patch releases, which carry the security fixes. Because nothing now announces a major release, review the support windows yourself and schedule upgrades before they lapse:
+
+| Component | Supported until | Plan an upgrade before |
+| --- | --- | --- |
+| Django 5.2 LTS | April 2028 (extended security support) | Late 2027 |
+| Python 3.13 | About October 2029 | Early 2029 |
+| PostgreSQL 17 | November 2029 (final release) | Mid 2029 |
+
+Treat each major upgrade as its own pull request: read the release notes, check that every dependency and the other two components support it (for example, Django must support the new Python version, and the PostgreSQL driver must support the new server), re-check licenses, run the full CI and the Compose smoke test, and update `plan.md`. A PostgreSQL major upgrade is easiest while the database holds no contributor data; once it does, it needs a dump-and-restore or `pg_upgrade` plan and a tested restore.
+
 ## Production configuration and proxy
 
 Use `config.settings.production`. Supply a long random `DJANGO_SECRET_KEY`, exact `DJANGO_ALLOWED_HOSTS`, exact HTTPS `DJANGO_CSRF_TRUSTED_ORIGINS`, and `DJANGO_REQUIRE_PUBLIC_CONTACT=1`.
