@@ -1,0 +1,51 @@
+{% extends "public_site/base.html" %}
+{% load i18n %}
+
+{% block title %}{% translate "How to contribute" %} · {% translate "Malayalam Speech Corpus" %}{% endblock %}
+
+{% block content %}
+<header class="content-header">
+  <p class="eyebrow">{% translate "Before you begin" %}</p>
+  <h1>{% translate "How to contribute" %}</h1>
+  <p class="lead">{% translate "A good recording is clear, faithful to the displayed sentence, and comfortable to review." %}</p>
+</header>
+
+<section aria-labelledby="record-heading">
+  <h2 id="record-heading">{% translate "Recording" %}</h2>
+  <ol class="guide-steps">
+    <li>
+      <h3>{% translate "Read the complete sentence first" %}</h3>
+      <p>{% translate "Understand every word before recording. Read the displayed text as it is written, without adding, replacing, or dropping words." %}</p>
+    </li>
+    <li>
+      <h3>{% translate "Find a quiet place" %}</h3>
+      <p>{% translate "Keep the phone or microphone a steady distance from your mouth. Reduce fans, traffic, music, and conversations in the background." %}</p>
+    </li>
+    <li>
+      <h3>{% translate "Speak naturally and clearly" %}</h3>
+      <p>{% translate "Use your normal voice and a comfortable pace. Do not shout, whisper, or rush. Leave a short pause before and after the sentence." %}</p>
+    </li>
+    <li>
+      <h3>{% translate "Listen before sending" %}</h3>
+      <p>{% translate "Play the recording. Record it again if the voice is cut off, too quiet, difficult to understand, or different from the displayed sentence." %}</p>
+    </li>
+  </ol>
+</section>
+
+<aside class="example-card" aria-labelledby="good-heading">
+  <h2 id="good-heading">{% translate "A useful recording sounds like this" %}</h2>
+  <p>{% translate "A steady voice says every word of the displayed sentence, with natural Malayalam pronunciation and no competing sound." %}</p>
+  <p><strong>{% translate "If it is not faithful, do not submit it." %}</strong></p>
+</aside>
+
+<section aria-labelledby="review-heading">
+  <h2 id="review-heading">{% translate "Reviewing" %}</h2>
+  <ol class="guide-steps">
+    <li><h3>{% translate "Compare with the sentence" %}</h3><p>{% translate "Listen from start to finish and decide whether every displayed word was spoken." %}</p></li>
+    <li><h3>{% translate "Check the sound" %}</h3><p>{% translate "Confirm that the voice is understandable and background noise does not make the words uncertain." %}</p></li>
+    <li><h3>{% translate "Choose carefully" %}</h3><p>{% translate "Approve only a clear match. If the sentence is missing words, changed, or hard to hear, do not approve it." %}</p></li>
+  </ol>
+</section>
+
+<p class="closing-link"><a href="{{ page_urls.faq }}">{% translate "Read what happens to recordings in the FAQ" %}</a></p>
+{% endblock %}

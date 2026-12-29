@@ -1,0 +1,15 @@
+:8000 {
+	handle_path /static/* {
+		root * /srv/static
+		file_server
+	}
+
+	handle {
+		header {
+			Content-Security-Policy "default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
+			Permissions-Policy "microphone=(), camera=(), geolocation=()"
+			Referrer-Policy "strict-origin-when-cross-origin"
+		}
+		reverse_proxy app:8000
+	}
+}

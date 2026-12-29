@@ -1,0 +1,41 @@
+{% extends "public_site/base.html" %}
+{% load i18n %}
+
+{% block title %}{% translate "Open-source licenses" %} · {% translate "Malayalam Speech Corpus" %}{% endblock %}
+
+{% block content %}
+<header class="content-header">
+  <p class="eyebrow">{% translate "Credits and notices" %}</p>
+  <h1>{% translate "Open-source licenses" %}</h1>
+  <p class="lead">{% translate "This site is built with open-source software and a licensed typeface. Each item below keeps its own license, and the license texts are served from this site." %}</p>
+</header>
+
+<section aria-labelledby="project-license-heading" class="license-summary">
+  <h2 id="project-license-heading">{% translate "This project" %}</h2>
+  <ul>
+    <li>{% translate "Source code and documentation: MIT License." %}</li>
+    <li>{% translate "The planned dataset: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)." %}</li>
+    <li>{% translate "The Gonaj name and logo are not licensed for reuse." %}</li>
+  </ul>
+</section>
+
+<section aria-labelledby="third-party-heading">
+  <h2 id="third-party-heading">{% translate "Third-party components" %}</h2>
+  <ul class="license-list">
+    {% for item in license_items %}
+    <li>
+      <h3>{{ item.name }}</h3>
+      <p>{{ item.purpose }}</p>
+      <p><strong>{% translate "License" %}:</strong> <span lang="en">{{ item.license }}</span></p>
+      {% if item.texts or item.url %}
+      <p>
+        {% for text in item.texts %}<a href="{{ text.url }}" lang="en">{{ text.label }}</a>{% if not forloop.last or item.url %} · {% endif %}{% endfor %}
+        {% if item.url %}<a href="{{ item.url }}" lang="en">{% translate "Upstream license" %}</a>{% endif %}
+      </p>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <p>{% translate "License texts are shown in English, as published by their authors." %}</p>
+</section>
+{% endblock %}

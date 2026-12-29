@@ -1,0 +1,19 @@
+{% load static i18n %}
+<!doctype html>
+<html lang="{{ page_language }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>{% block title %}{% translate "Malayalam Speech Corpus" %}{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'public_site/site.css' %}?v=4">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{% translate "Skip to content" %}</a>
+    {% include "public_site/header.html" %}
+    <main id="main" class="page-shell">
+      {% block content %}{% endblock %}
+    </main>
+    {% include "public_site/footer.html" %}
+  </body>
+</html>
