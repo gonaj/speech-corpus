@@ -2,7 +2,7 @@ name: malayalam-speech-corpus
 
 services:
   db:
-    image: postgres:17.7-alpine
+    image: postgres:17.12-alpine
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-speech_corpus}
       POSTGRES_USER: ${POSTGRES_USER:-speech_corpus}
