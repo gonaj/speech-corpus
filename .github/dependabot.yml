@@ -1,3 +1,7 @@
+# The MVP stack is pinned on purpose: Django 5.2 LTS, Python 3.13, and PostgreSQL 17.
+# Major upgrades of those three are deliberate, separately tested changes (see
+# docs/operations.md, "Planned stack upgrades"), so Dependabot only proposes
+# minor and patch updates for them. Other dependencies are not restricted.
 version: 2
 updates:
   - package-ecosystem: pip
@@ -5,16 +9,26 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      - dependency-name: django
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: docker
     directory: /
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    ignore:
+      # Python minor releases (3.14, 3.15, ...) are the upgrades to review by hand.
+      - dependency-name: python
+        versions: [">=3.14"]
   - package-ecosystem: docker-compose
     directory: /
     schedule:
       interval: weekly
     open-pull-requests-limit: 3
+    ignore:
+      - dependency-name: postgres
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
