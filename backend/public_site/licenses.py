@@ -70,16 +70,6 @@ ITEMS = (
         package="sqlparse",
     ),
     Item(
-        "packaging",
-        gettext_noop("Gunicorn support library"),
-        "Apache-2.0 OR BSD-2-Clause",
-        (
-            ("Apache-2.0 text", THIRD_PARTY_PREFIX + "packaging-LICENSE.APACHE"),
-            ("BSD-2-Clause text", THIRD_PARTY_PREFIX + "packaging-LICENSE.BSD"),
-        ),
-        package="packaging",
-    ),
-    Item(
         "Manjari",
         gettext_noop("Malayalam typeface served with these pages"),
         "SIL Open Font License 1.1",
