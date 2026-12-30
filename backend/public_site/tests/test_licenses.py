@@ -36,10 +36,10 @@ class LicensesPageTests(SimpleTestCase):
         self.assertEqual(response.status_code, 303)
         self.assertEqual(response["Location"], "/licenses?lang=en")
 
-    def test_every_locked_runtime_package_is_declared(self):
+    def test_declared_runtime_packages_match_the_lockfile(self):
         locked = {name.lower() for name in locked_packages()}
         self.assertTrue(locked)
-        self.assertEqual(locked - SHIPPED_PACKAGES, set())
+        self.assertEqual(locked, SHIPPED_PACKAGES)
 
     def test_declared_license_texts_exist_and_are_served_as_plain_text(self):
         for filename in sorted(third_party_files()):

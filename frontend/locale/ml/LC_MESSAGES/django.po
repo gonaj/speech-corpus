@@ -33,9 +33,6 @@ msgstr ""
 msgid "Django support library"
 msgstr "ജാങ്കോയുടെ സഹായക ലൈബ്രറി"
 
-msgid "Gunicorn support library"
-msgstr "ഗൺയൂണികോണിന്റെ സഹായക ലൈബ്രറി"
-
 msgid "Malayalam typeface served with these pages"
 msgstr "ഈ പേജുകൾക്കൊപ്പം നൽകുന്ന മലയാളം അക്ഷരരൂപം"
 
