@@ -56,6 +56,8 @@ Set `DELETION_EMAIL` to a verified Gonaj inbox and test its delivery. Set `DATAS
 
 Production cookies use Secure, HTTPS redirects, and a short initial HSTS period. Raise HSTS only after confirming HTTPS. Do not enable preload in this release. The public Caddy policy permits same-origin styles, fonts, scripts, and forms; it denies embedding, object loading, microphone, camera, and geolocation.
 
+**Before the first public launch, test backup and restore even if PostgreSQL starts with a fresh volume.** Initialize the database, take an encrypted off-site backup using the production backup process, and restore it into an isolated environment. Verify the restored data and record the result in the [public launch evidence](#public-launch-evidence) before opening the site to visitors.
+
 ## Public launch evidence
 
 The production maintainer records the following before public launch:
