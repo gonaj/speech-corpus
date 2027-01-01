@@ -1,6 +1,7 @@
 import os
 from pathlib import Path
 
+from config import languages
 from config.public_content import get_public_content
 
 
@@ -56,8 +57,25 @@ DATABASES = {
     }
 }
 
+# Interface languages: edit only LANGUAGE_CODE and INTERFACE_LANGUAGES.
+# See "Adding an interface language" in CONTRIBUTING.md.
 LANGUAGE_CODE = "ml"
-LANGUAGES = [("ml", "Malayalam"), ("en", "English")]
+INTERFACE_LANGUAGES = languages.validate_interface_languages(
+    [
+        languages.InterfaceLanguage(
+            code="ml",
+            name="മലയാളം",
+            switch_label="മലയാളത്തിലേക്ക് മാറി ഈ ബ്രൗസറിൽ ഓർമ്മിക്കുക",
+        ),
+        languages.InterfaceLanguage(
+            code="en",
+            name="English",
+            switch_label="Switch to English and remember it on this browser",
+        ),
+    ],
+    LANGUAGE_CODE,
+)
+LANGUAGES = [(entry.code, entry.name) for entry in INTERFACE_LANGUAGES]
 USE_I18N = True
 USE_TZ = True
 TIME_ZONE = "Asia/Kolkata"

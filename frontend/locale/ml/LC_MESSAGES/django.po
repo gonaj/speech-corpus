@@ -54,9 +54,6 @@ msgstr "പേജിലേക്ക് മടങ്ങി ഭാഷ ഓർമ്
 msgid "The language change was not accepted"
 msgstr "ഭാഷ മാറ്റം സ്വീകരിച്ചില്ല"
 
-msgid "Return to the page and use the Malayalam or English save button."
-msgstr "പേജിലേക്ക് മടങ്ങി മലയാളം അല്ലെങ്കിൽ ഇംഗ്ലീഷ് ഓർമ്മിക്കുന്ന ബട്ടൺ ഉപയോഗിക്കുക."
-
 msgid "The language choice could not be saved"
 msgstr "ഭാഷ തിരഞ്ഞെടുക്കൽ ഓർമ്മിക്കാൻ കഴിഞ്ഞില്ല"
 

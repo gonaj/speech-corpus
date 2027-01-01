@@ -9,7 +9,7 @@ from django.utils import translation
 from django.utils.translation import gettext
 
 from .licenses import ITEMS, STATIC_PREFIX, THIRD_PARTY_PREFIX, third_party_files
-from .localization import language_for_request, with_language
+from .localization import alternative_languages, language_for_request, with_language
 
 
 PAGE_ROUTES = {
@@ -31,11 +31,10 @@ def page_context(request, page_key: str, language: str) -> dict:
         key: with_language(reverse(route), language)
         for key, route in PAGE_ROUTES.items()
     }
-    alternate_language = "en" if language == "ml" else "ml"
     return {
         "page_key": page_key,
         "page_language": language,
-        "target_language": alternate_language,
+        "switch_languages": alternative_languages(language),
         "page_urls": page_urls,
         "switch_url": with_language(
             reverse("public_site:save-language"), language

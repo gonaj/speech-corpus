@@ -1,7 +1,9 @@
 from http.cookies import SimpleCookie
 
 from django.conf import settings
-from django.test import Client, SimpleTestCase
+from django.test import Client, SimpleTestCase, override_settings
+
+from config.languages import InterfaceLanguage
 
 
 class LanguageTests(SimpleTestCase):
@@ -109,3 +111,89 @@ class LanguageTests(SimpleTestCase):
         response = self.client.get("/language?lang=en")
         self.assertIn("private", response.headers["Cache-Control"])
         self.assertIn("no-store", response.headers["Cache-Control"])
+
+    def _error_responses(self, language):
+        token = self._csrf_token(language=language)
+        invalid = self.client.post(
+            f"/language?lang={language}",
+            {"page": "guide", "language": "not-a-locale", "csrfmiddlewaretoken": token},
+        )
+        tokenless = Client(enforce_csrf_checks=True).post(
+            f"/language?lang={language}", {"page": "guide", "language": language}
+        )
+        wrong_method = Client().get(f"/language?lang={language}")
+        return {400: invalid, 403: tokenless, 405: wrong_method}
+
+    def test_error_pages_use_only_the_page_language(self):
+        expected = {
+            "ml": ("മലയാളം സംസാര ശേഖരം", "മുഖം"),
+            "en": ("Malayalam Speech Corpus", "Home"),
+        }
+        for language, (site_name, home) in expected.items():
+            for status, response in self._error_responses(language).items():
+                with self.subTest(language=language, status=status):
+                    self.assertEqual(response.status_code, status)
+                    html = response.content.decode()
+                    self.assertIn(f'lang="{language}"', html)
+                    self.assertIn(f"· {site_name}</title>", html)
+                    self.assertIn(f'<p class="eyebrow">{site_name}</p>', html)
+                    self.assertIn(f'href="/?lang={language}">{home}</a>', html)
+                    self.assertNotIn("Home / മുഖം", html)
+                    self.assertNotIn("Malayalam or English", html)
+                    self.assertNotIn("മലയാളം അല്ലെങ്കിൽ ഇംഗ്ലീഷ്", html)
+
+    def test_invalid_choice_explanation_names_no_language(self):
+        responses = {
+            "en": "Return to the page and use the save-language button.",
+            "ml": "പേജിലേക്ക് മടങ്ങി ഭാഷ ഓർമ്മിക്കുന്ന ബട്ടൺ ഉപയോഗിക്കുക.",
+        }
+        for language, explanation in responses.items():
+            with self.subTest(language=language):
+                response = self._error_responses(language)[400]
+                self.assertContains(response, explanation, status_code=400)
+
+
+TAMIL = InterfaceLanguage("ta", "தமிழ்", "தமிழுக்கு மாறி இந்த உலாவியில் நினைவில் வைக்கவும்")
+
+
+class ConfiguredLanguageTests(SimpleTestCase):
+    @override_settings(LANGUAGE_CODE="en")
+    def test_default_comes_from_language_code(self):
+        fresh = Client()
+        self.assertContains(fresh.get("/guide"), 'lang="en"')
+        self.assertContains(fresh.get("/language"), 'lang="en"', status_code=405)
+
+    def _with_tamil(self):
+        entries = (*settings.INTERFACE_LANGUAGES, TAMIL)
+        return override_settings(
+            INTERFACE_LANGUAGES=entries,
+            LANGUAGES=[(entry.code, entry.name) for entry in entries],
+        )
+
+    def test_switch_offers_every_other_configured_language_in_order(self):
+        with self._with_tamil():
+            html = self.client.get("/guide", {"lang": "ml"}).content.decode()
+        self.assertEqual(html.count('class="compact-language-form"'), 2)
+        english = html.index('name="language" value="en"')
+        tamil = html.index('name="language" value="ta"')
+        self.assertLess(english, tamil)
+        self.assertIn('lang="ta" aria-label="தமிழுக்கு மாறி இந்த உலாவியில் நினைவில் வைக்கவும்"', html)
+        self.assertIn("<span>தமிழ்</span>", html)
+        self.assertNotIn('name="language" value="ml"', html)
+
+    def test_language_is_supported_only_while_configured(self):
+        with self._with_tamil():
+            self.assertContains(self.client.get("/guide", {"lang": "ta"}), '<html lang="ta"')
+        self.assertContains(self.client.get("/guide", {"lang": "ta"}), '<html lang="ml"')
+
+    def test_saved_language_removed_from_configuration_falls_back_to_default(self):
+        self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = "ta"
+        response = self.client.get("/guide")
+        self.assertEqual(response.status_code, 200)
+        self.assertContains(response, '<html lang="ml"')
+
+    def test_language_without_translation_catalog_still_has_a_label(self):
+        with self._with_tamil():
+            response = self.client.get("/guide", {"lang": "en"})
+        self.assertContains(response, "<span>தமிழ்</span>")
+        self.assertContains(response, 'aria-label="தமிழுக்கு மாறி இந்த உலாவியில் நினைவில் வைக்கவும்"')

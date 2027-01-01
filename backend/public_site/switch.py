@@ -16,7 +16,7 @@ ERROR_METHOD_EXPLANATION = gettext_noop(
 )
 ERROR_INPUT_TITLE = gettext_noop("The language change was not accepted")
 ERROR_INPUT_EXPLANATION = gettext_noop(
-    "Return to the page and use the Malayalam or English save button."
+    "Return to the page and use the save-language button."
 )
 ERROR_CSRF_TITLE = gettext_noop("The language choice could not be saved")
 ERROR_CSRF_EXPLANATION = gettext_noop(
