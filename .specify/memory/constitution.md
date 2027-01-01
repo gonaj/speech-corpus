@@ -89,6 +89,12 @@
   add or upgrade dependencies MUST re-check licenses, since a license can
   change between versions.
 
+### VII. MVP Admission Test
+
+- To be included in the MVP, a feature proposal MUST show how the feature helps
+  validate the core recording, review, or publishing workflow, or identify the
+  launch requirement it satisfies.
+
 ## Monorepo and Architecture
 
 - The codebase MUST be a single Git monorepo under Gonaj when published, with
@@ -100,9 +106,15 @@
   and Caddy. A separate frontend stack is permitted only if an approved plan
   documents a requirement the server-rendered baseline cannot meet and how
   the alternative preserves the shared design and security rules.
+- Before adding complexity to the MVP, the plan MUST identify the current
+  requirement and document why the existing approach cannot meet it.
 
 ## Development and Release Gates
 
+- Each phase (public information site, contribution launch, and first public
+  dataset release) MUST launch only when its required data is available and its
+  applicable safeguards have been verified. The release plan MUST identify those
+  prerequisites and record the verification evidence.
 - Plans and pull requests MUST identify affected principles and the checks or
   evidence used to verify them. CI MUST pass automated tests, dependency
   vulnerability checks, dependency license checks, and Django deployment checks
@@ -112,8 +124,9 @@
   and every implementation that adds one MUST update `NOTICE.md` in the same
   pull request. Reviewers MUST block changes that omit either.
 - UI changes MUST be checked against the shared design in both languages.
-  Before launch, confirm the recording and review flows on real iOS and Android
-  devices, including microphone denial, failed uploads, and assistive technology.
+  Before launching the recording and review flows, verify them on real iOS and
+  Android devices, including microphone denial, failed uploads, and assistive
+  technology.
 - Before launch, verify a restore from encrypted off-site backups, test
   operational alerts, and have the consent text, privacy notice, and deletion
   process reviewed for applicable data protection obligations. Production
@@ -140,4 +153,4 @@
   non-semantic clarifications. Preserve the original ratification date and
   update the amendment date when the text changes.
 
-**Version**: 1.1.0 | **Ratified**: 2026-12-27 | **Last Amended**: 2026-12-28
+**Version**: 1.2.0 | **Ratified**: 2026-12-27 | **Last Amended**: 2027-01-01
