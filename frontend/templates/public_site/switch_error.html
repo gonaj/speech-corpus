@@ -1,18 +1,18 @@
-{% load static %}
+{% load i18n static %}
 <!doctype html>
 <html lang="{{ page_language }}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ error_title }} · Malayalam Speech Corpus</title>
+    <title>{{ error_title }} · {% translate "Malayalam Speech Corpus" %}</title>
     <link rel="stylesheet" href="{% static 'public_site/site.css' %}?v=4">
   </head>
   <body>
     <main class="error-page page-shell">
-      <p class="eyebrow">Malayalam Speech Corpus</p>
+      <p class="eyebrow">{% translate "Malayalam Speech Corpus" %}</p>
       <h1>{{ error_title }}</h1>
       <p class="lead">{{ error_explanation }}</p>
-      <a class="button primary" href="/{% if page_language %}?lang={{ page_language }}{% endif %}">Home / മുഖം</a>
+      <a class="button primary" href="/{% if page_language %}?lang={{ page_language }}{% endif %}">{% translate "Home" %}</a>
     </main>
   </body>
 </html>

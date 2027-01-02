@@ -3,11 +3,12 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from django.conf import settings
 
 
-SUPPORTED_LANGUAGES = ("ml", "en")
-
-
 def is_supported(language: str | None) -> bool:
-    return language in SUPPORTED_LANGUAGES
+    return any(entry.code == language for entry in settings.INTERFACE_LANGUAGES)
+
+
+def alternative_languages(current: str) -> list:
+    return [entry for entry in settings.INTERFACE_LANGUAGES if entry.code != current]
 
 
 def language_for_request(request) -> str:
@@ -18,17 +19,11 @@ def language_for_request(request) -> str:
     saved = request.COOKIES.get(settings.LANGUAGE_COOKIE_NAME)
     if is_supported(saved):
         return saved
-    return "ml"
+    return settings.LANGUAGE_CODE
 
 
-def language_from_error_request(request) -> str:
-    requested = request.GET.get("lang")
-    if is_supported(requested):
-        return requested
-    saved = request.COOKIES.get(settings.LANGUAGE_COOKIE_NAME)
-    if is_supported(saved):
-        return saved
-    return "ml"
+# Error pages resolve the language exactly as normal pages do.
+language_from_error_request = language_for_request
 
 
 def with_language(url: str, language: str) -> str:
